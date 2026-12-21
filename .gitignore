@@ -1,0 +1,7 @@
+# Moodle source and third-party tooling: they have their own repositories
+moodle/
+infrastructure/moodle-docker/
+
+# Local lab credentials: never committed
+*.local.txt
+*.local.*
